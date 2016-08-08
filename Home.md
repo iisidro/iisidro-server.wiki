@@ -5,7 +5,7 @@ Aca encontrarás toda la documentación referida a los distintos endpoints de la
 Basados en: /v2/api-docs/
 
 ## Cuenta Usuario
-"/api/account"
+### /api/account
 ```json
 {  
    "get":{  
