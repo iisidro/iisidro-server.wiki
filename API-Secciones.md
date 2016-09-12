@@ -1,0 +1,133 @@
+# Secciones
+
+## Alta / Modificacion / Get all
+
+### /api/secciones
+
+
+
+```json
+{  
+   "get":{  
+      "tags":[  
+         "seccion-resource"
+      ],
+      "summary":"getAllSeccions",
+      "operationId":"getAllSeccionsUsingGET",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK",
+            "schema":{  
+               "type":"array",
+               "items":{  
+                  "$ref":"#/definitions/Seccion"
+               }
+            }
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
+         },
+         "404":{  
+            "description":"Not Found"
+         }
+      }
+   },
+   "post":{  
+      "tags":[  
+         "seccion-resource"
+      ],
+      "summary":"createSeccion",
+      "operationId":"createSeccionUsingPOST",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "parameters":[  
+         {  
+            "in":"body",
+            "name":"seccion",
+            "description":"seccion",
+            "required":true,
+            "schema":{  
+               "$ref":"#/definitions/Seccion"
+            }
+         }
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK",
+            "schema":{  
+               "$ref":"#/definitions/Seccion"
+            }
+         },
+         "201":{  
+            "description":"Created"
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
+         },
+         "404":{  
+            "description":"Not Found"
+         }
+      }
+   },
+   "put":{  
+      "tags":[  
+         "seccion-resource"
+      ],
+      "summary":"updateSeccion",
+      "operationId":"updateSeccionUsingPUT",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "parameters":[  
+         {  
+            "in":"body",
+            "name":"seccion",
+            "description":"seccion",
+            "required":true,
+            "schema":{  
+               "$ref":"#/definitions/Seccion"
+            }
+         }
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK",
+            "schema":{  
+               "$ref":"#/definitions/Seccion"
+            }
+         },
+         "201":{  
+            "description":"Created"
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
+         },
+         "404":{  
+            "description":"Not Found"
+         }
+      }
+   }
+}
+```
