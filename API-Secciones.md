@@ -2,9 +2,7 @@
 
 ## Alta / Modificacion / Get all
 
-### /api/secciones
-
-
+### Path: /api/secciones
 
 ```json
 {  
@@ -126,6 +124,93 @@
          },
          "404":{  
             "description":"Not Found"
+         }
+      }
+   }
+}
+```
+
+
+## Delete / Find One
+
+### Path: /api/secciones/{id}
+
+```json
+{  
+   "get":{  
+      "tags":[  
+         "seccion-resource"
+      ],
+      "summary":"getSeccion",
+      "operationId":"getSeccionUsingGET",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "parameters":[  
+         {  
+            "name":"id",
+            "in":"path",
+            "description":"id",
+            "required":true,
+            "type":"integer",
+            "format":"int64"
+         }
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK",
+            "schema":{  
+               "$ref":"#/definitions/Seccion"
+            }
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
+         },
+         "404":{  
+            "description":"Not Found"
+         }
+      }
+   },
+   "delete":{  
+      "tags":[  
+         "seccion-resource"
+      ],
+      "summary":"deleteSeccion",
+      "operationId":"deleteSeccionUsingDELETE",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "parameters":[  
+         {  
+            "name":"id",
+            "in":"path",
+            "description":"id",
+            "required":true,
+            "type":"integer",
+            "format":"int64"
+         }
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK"
+         },
+         "204":{  
+            "description":"No Content"
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
          }
       }
    }
