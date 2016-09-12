@@ -158,7 +158,7 @@
 
 ## Find all by encuesta id
 
-### Path: /api/seccionsByEncuesta/{encuestaId}
+### Path: /api/seccionesByEncuesta/{encuestaId}
 
 ```json
 {  
