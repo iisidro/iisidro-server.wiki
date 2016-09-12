@@ -1,5 +1,31 @@
 # Secciones
 
+## Seccion Model
+
+```json
+{  
+   "properties":{  
+      "codigo":{  
+         "type":"string"
+      },
+      "encuesta":{  
+         "$ref":"#/definitions/Encuesta"
+      },
+      "id":{  
+         "type":"integer",
+         "format":"int64"
+      },
+      "nombre":{  
+         "type":"string"
+      },
+      "orden":{  
+         "type":"integer",
+         "format":"int32"
+      }
+   }
+}
+```
+
 ## Alta / Modificacion / Get all
 
 ### Path: /api/secciones
@@ -130,6 +156,57 @@
 }
 ```
 
+## Find all by encuesta id
+
+### Path: /api/seccionsByEncuesta/{encuestaId}
+
+```json
+{  
+   "get":{  
+      "tags":[  
+         "seccion-resource"
+      ],
+      "summary":"getAllSeccionsByEncuesta",
+      "operationId":"getAllSeccionsByEncuestaUsingGET",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "parameters":[  
+         {  
+            "name":"encuestaId",
+            "in":"path",
+            "description":"encuestaId",
+            "required":true,
+            "type":"integer",
+            "format":"int64"
+         }
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK",
+            "schema":{  
+               "type":"array",
+               "items":{  
+                  "$ref":"#/definitions/Seccion"
+               }
+            }
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
+         },
+         "404":{  
+            "description":"Not Found"
+         }
+      }
+   }
+}
+```
 
 ## Delete / Find One
 
