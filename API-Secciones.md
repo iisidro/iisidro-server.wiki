@@ -293,3 +293,103 @@
    }
 }
 ```
+
+
+## Secciones de una encuesta
+### GET /api/seccion/encuesta/{encuestaId}
+```json
+{  
+   "summary":"getSeccionesByEncuesta",
+   "operationId":"getSeccionesByEncuestaUsingGET",
+   "consumes":[  
+      "application/json"
+   ],
+   "produces":[  
+      "application/json"
+   ],
+   "parameters":[  
+      {  
+         "name":"encuestaId",
+         "in":"path",
+         "description":"encuestaId",
+         "required":true,
+         "type":"integer",
+         "format":"int64"
+      }
+   ],
+   "responses":{  
+      "200":{  
+         "description":"OK",
+         "schema":{  
+            "type":"array",
+            "items":{  
+               "$ref":"#/definitions/Seccion"
+            }
+         }
+      },
+      "401":{  
+         "description":"Unauthorized"
+      },
+      "403":{  
+         "description":"Forbidden"
+      },
+      "404":{  
+         "description":"Not Found"
+      }
+   }
+}
+```
+
+## POST secciones a una encuesta
+### POST /api/secciones/encuesta/{seccionId}
+```json
+{  
+   "summary":"updateSeccionesEncuesta",
+   "operationId":"updateSeccionesEncuestaUsingPOST",
+   "consumes":[  
+      "application/json"
+   ],
+   "produces":[  
+      "application/json"
+   ],
+   "parameters":[  
+      {  
+         "in":"body",
+         "name":"secciones",
+         "description":"secciones",
+         "required":true,
+         "schema":{  
+            "type":"array",
+            "items":{  
+               "$ref":"#/definitions/Seccion"
+            }
+         }
+      },
+      {  
+         "name":"encuestaId",
+         "in":"path",
+         "description":"encuestaId",
+         "required":true,
+         "type":"integer",
+         "format":"int64"
+      }
+   ],
+   "responses":{  
+      "200":{  
+         "description":"OK"
+      },
+      "201":{  
+         "description":"Created"
+      },
+      "401":{  
+         "description":"Unauthorized"
+      },
+      "403":{  
+         "description":"Forbidden"
+      },
+      "404":{  
+         "description":"Not Found"
+      }
+   }
+}
+```
