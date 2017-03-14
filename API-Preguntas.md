@@ -230,108 +230,103 @@
    }
 }
 ```
-### Preguntas de una seccion
+
+## Preguntas de una seccion
+### GET /api/preguntas/seccion/{seccionId}
 ```json
-"/api/preguntas/seccion/{seccionId}": {
-"get": {
-"tags": [
-"pregunta-resource"
-],
-"summary": "findPreguntasBySeccion",
-"operationId": "findPreguntasBySeccionUsingGET",
-"consumes": [
-"application/json"
-],
-"produces": [
-"application/json"
-],
-"parameters": [
-{
-"name": "seccionId",
-"in": "path",
-"description": "seccionId",
-"required": true,
-"type": "integer",
-"format": "int64"
+{  
+   "summary":"findPreguntasBySeccion",
+   "operationId":"findPreguntasBySeccionUsingGET",
+   "consumes":[  
+      "application/json"
+   ],
+   "produces":[  
+      "application/json"
+   ],
+   "parameters":[  
+      {  
+         "name":"seccionId",
+         "in":"path",
+         "description":"seccionId",
+         "required":true,
+         "type":"integer",
+         "format":"int64"
+      }
+   ],
+   "responses":{  
+      "200":{  
+         "description":"OK",
+         "schema":{  
+            "type":"array",
+            "items":{  
+               "$ref":"#/definitions/Pregunta"
+            }
+         }
+      },
+      "401":{  
+         "description":"Unauthorized"
+      },
+      "403":{  
+         "description":"Forbidden"
+      },
+      "404":{  
+         "description":"Not Found"
+      }
+   }
 }
-],
-"responses": {
-"200": {
-"description": "OK",
-"schema": {
-"type": "array",
-"items": {
-"$ref": "#/definitions/Pregunta"
-}
-}
-},
-"401": {
-"description": "Unauthorized"
-},
-"403": {
-"description": "Forbidden"
-},
-"404": {
-"description": "Not Found"
-}
-}
-},
 ```
 
-# POST preguntas a seccion
+## POST preguntas a seccion
+### POST /api/preguntas/seccion/{seccionId}
 ```json
-"post": {
-"tags": [
-"pregunta-resource"
-],
-"summary": "updatePreguntasSection",
-"operationId": "updatePreguntasSectionUsingPOST",
-"consumes": [
-"application/json"
-],
-"produces": [
-"application/json"
-],
-"parameters": [
-{
-"in": "body",
-"name": "preguntas",
-"description": "preguntas",
-"required": true,
-"schema": {
-"type": "array",
-"items": {
-"$ref": "#/definitions/Pregunta"
-}
-}
-},
-{
-"name": "seccionId",
-"in": "path",
-"description": "seccionId",
-"required": true,
-"type": "integer",
-"format": "int64"
-}
-],
-"responses": {
-"200": {
-"description": "OK"
-},
-"201": {
-"description": "Created"
-},
-"401": {
-"description": "Unauthorized"
-},
-"403": {
-"description": "Forbidden"
-},
-"404": {
-"description": "Not Found"
-}
-}
-}
+{  
+   "summary":"updatePreguntasSection",
+   "operationId":"updatePreguntasSectionUsingPOST",
+   "consumes":[  
+      "application/json"
+   ],
+   "produces":[  
+      "application/json"
+   ],
+   "parameters":[  
+      {  
+         "in":"body",
+         "name":"preguntas",
+         "description":"preguntas",
+         "required":true,
+         "schema":{  
+            "type":"array",
+            "items":{  
+               "$ref":"#/definitions/Pregunta"
+            }
+         }
+      },
+      {  
+         "name":"seccionId",
+         "in":"path",
+         "description":"seccionId",
+         "required":true,
+         "type":"integer",
+         "format":"int64"
+      }
+   ],
+   "responses":{  
+      "200":{  
+         "description":"OK"
+      },
+      "201":{  
+         "description":"Created"
+      },
+      "401":{  
+         "description":"Unauthorized"
+      },
+      "403":{  
+         "description":"Forbidden"
+      },
+      "404":{  
+         "description":"Not Found"
+      }
+   }
 }
 ```
 
