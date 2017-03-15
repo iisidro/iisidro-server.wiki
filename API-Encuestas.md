@@ -1,6 +1,6 @@
 # API Encuestas
 
-## Get encuestas
+## Listar encuestas
 ### /api/encuestas
 ```json
 {
@@ -35,7 +35,7 @@
    }
 
 ```
-## Add encuesta
+## Agregar encuesta
 ### POST /api/encuestas
 ```json
 {
