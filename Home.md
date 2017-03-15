@@ -9,3 +9,5 @@ Basados en: /v2/api-docs/
 [API Preguntas](https://github.com/iisidro/iisidro-server/wiki/API-Preguntas)
 
 [API Secciones](https://github.com/iisidro/iisidro-server/wiki/API-Secciones)
+
+[API Encuestas](https://github.com/iisidro/iisidro-server/wiki/API-Encuestas)
