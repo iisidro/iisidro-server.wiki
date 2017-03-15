@@ -1,6 +1,6 @@
 # API Encuestas
 
-## Objeto
+## Modelo
 ```json
 {  
    "properties":{  
