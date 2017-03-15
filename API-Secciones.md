@@ -1,6 +1,6 @@
 # Secciones
 
-## Seccion Model
+## Modelo
 
 ```json
 {  
@@ -8,8 +8,11 @@
       "codigo":{  
          "type":"string"
       },
-      "encuesta":{  
-         "$ref":"#/definitions/Encuesta"
+      "encuestas":{  
+         "type":"array",
+         "items":{  
+            "$ref":"#/definitions/Encuesta"
+         }
       },
       "id":{  
          "type":"integer",
@@ -21,6 +24,12 @@
       "orden":{  
          "type":"integer",
          "format":"int32"
+      },
+      "preguntas":{  
+         "type":"array",
+         "items":{  
+            "$ref":"#/definitions/Pregunta"
+         }
       }
    }
 }
