@@ -39,7 +39,7 @@
 ### POST /api/encuestas
 ```json
 {
-"summary":"createEncuesta",
+      "summary":"createEncuesta",
       "operationId":"createEncuestaUsingPOST",
       "consumes":[  
          "application/json"
@@ -83,6 +83,7 @@
 ```
 ## Actualizar encuesta
 ### PUT /api/encuestas
+```json
 {
       "summary":"updateEncuesta",
       "operationId":"updateEncuestaUsingPUT",
