@@ -1,5 +1,30 @@
 # API Encuestas
 
+## Objeto
+```json
+{  
+   "properties":{  
+      "fechaHoraCreacion":{  
+         "type":"string",
+         "format":"date-time"
+      },
+      "id":{  
+         "type":"integer",
+         "format":"int64"
+      },
+      "nombre":{  
+         "type":"string"
+      },
+      "secciones":{  
+         "type":"array",
+         "items":{  
+            "$ref":"#/definitions/Seccion"
+         }
+      }
+   }
+}
+```
+
 ## Listar encuestas
 ### /api/encuestas
 ```json
