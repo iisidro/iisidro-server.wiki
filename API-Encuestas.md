@@ -127,3 +127,84 @@
    }
 }
 ```
+
+## Obtener una encuesta
+### GET /api/encuestas/{id}
+```json
+{
+      "summary":"getEncuesta",
+      "operationId":"getEncuestaUsingGET",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "parameters":[  
+         {  
+            "name":"id",
+            "in":"path",
+            "description":"id",
+            "required":true,
+            "type":"integer",
+            "format":"int64"
+         }
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK",
+            "schema":{  
+               "$ref":"#/definitions/Encuesta"
+            }
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
+         },
+         "404":{  
+            "description":"Not Found"
+         }
+      }
+}
+```
+
+## Eliminar una encuesta
+### DELETE /api/encuestas/{id}
+```json
+{  
+      "summary":"deleteEncuesta",
+      "operationId":"deleteEncuestaUsingDELETE",
+      "consumes":[  
+         "application/json"
+      ],
+      "produces":[  
+         "application/json"
+      ],
+      "parameters":[  
+         {  
+            "name":"id",
+            "in":"path",
+            "description":"id",
+            "required":true,
+            "type":"integer",
+            "format":"int64"
+         }
+      ],
+      "responses":{  
+         "200":{  
+            "description":"OK"
+         },
+         "204":{  
+            "description":"No Content"
+         },
+         "401":{  
+            "description":"Unauthorized"
+         },
+         "403":{  
+            "description":"Forbidden"
+         }
+      }
+}
+```
